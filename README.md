@@ -4,7 +4,9 @@
 
 <br />
 
-[LinkedIn](https://www.linkedin.com/in/joaopedrodemattos/) [Portfólio](https://jpmattos.vercel.app/) [E-mail](mailto:joaopedro261206@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square)](https://www.linkedin.com/in/joaopedrodemattos/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111111?style=flat-square)](https://jpmattos.vercel.app/)
+[![E-mail](https://img.shields.io/badge/E--mail-111111?style=flat-square)](mailto:joaopedro261206@gmail.com)
 
 
 </div>
