@@ -1,27 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" role="img" aria-labelledby="title">
   <title id="title">Welcome to João Pedro's GitHub</title>
   <defs>
-    <linearGradient id="sky" x2="0" y2="1">
-      <stop stop-color="#777"/><stop offset=".7" stop-color="#d8d8d8"/><stop offset="1" stop-color="#aaa"/>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101114"/><stop offset=".5" stop-color="#34363b"/><stop offset="1" stop-color="#101114"/>
     </linearGradient>
-    <linearGradient id="river" x2=".3" y2="1">
-      <stop stop-color="#aaa"/><stop offset="1" stop-color="#eee"/>
+    <radialGradient id="glow">
+      <stop stop-color="#d8dbe2" stop-opacity=".8"/><stop offset="1" stop-color="#9da2ae" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".85" y2="1">
+      <stop stop-color="#fff" stop-opacity=".23"/><stop offset=".48" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/>
     </linearGradient>
-    <filter id="grain">
-      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".75"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".42"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-50%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="14"/>
     </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+    <clipPath id="bounds"><path d="M0 0h1100v320H0z"/></clipPath>
+    <clipPath id="panel"><rect x="235" y="48" width="630" height="224" rx="25"/></clipPath>
   </defs>
-  <path fill="url(#sky)" d="M0 0h1100v320H0z"/>
-  <g fill="#202020" text-anchor="middle" font-family="Consolas, monospace">
-    <text x="550" y="76" font-size="32" letter-spacing="1">Welcome to João Pedro's GitHub</text>
-    <text x="550" y="110" font-size="24">&lt;/&gt;</text>
+  <g clip-path="url(#bounds)">
+    <path fill="url(#bg)" d="M0 0h1100v320H0z"/>
+    <ellipse cx="120" cy="35" rx="330" ry="200" fill="url(#glow)"/>
+    <ellipse cx="1010" cy="305" rx="340" ry="210" fill="url(#glow)"/>
+    <g fill="none" stroke="#c4c7cf" filter="url(#soft)">
+      <path d="M-80 310 Q130 10 355 -60" stroke-width="42" opacity=".4"/>
+      <path d="M770 375 Q940 120 1180 50" stroke-width="48" opacity=".45"/>
+    </g>
+    <g fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5">
+      <rect x="60" y="86" width="155" height="155" rx="34" transform="rotate(-22 137 163)"/>
+      <rect x="890" y="73" width="148" height="148" rx="32" transform="rotate(24 964 147)"/>
+      <circle cx="212" cy="37" r="17"/>
+      <circle cx="889" cy="275" r="20"/>
+    </g>
+    <rect x="239" y="61" width="630" height="224" rx="25" fill="#08090b" opacity=".65" filter="url(#shadow)"/>
+    <rect x="235" y="48" width="630" height="224" rx="25" fill="#383a40" fill-opacity=".52"/>
+    <rect x="235" y="48" width="630" height="224" rx="25" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+    <g clip-path="url(#panel)" opacity=".12">
+      <path d="M200 45h350L340 270H110Z" fill="#fff"/>
+    </g>
+    <g fill="#f3f3f5" text-anchor="middle" font-family="Consolas, monospace">
+      <text x="550" y="141" font-size="32" font-weight="600">Welcome to João Pedro's GitHub</text>
+      <text x="550" y="183" font-size="24" opacity=".8">&lt;/&gt;</text>
+    </g>
   </g>
-  <path fill="#555" d="M0 209 Q75 178 140 186 T275 198 Q347 171 410 188 T530 197 Q608 177 676 195 T815 190 Q894 167 955 186 T1100 178 V320H0Z"/>
-  <path fill="#343434" d="M0 195 Q64 174 111 177 Q162 180 216 207 Q268 224 332 202 Q397 180 459 202 Q500 217 552 211 Q608 191 654 200 Q721 210 784 199 Q851 189 910 209 Q1014 222 1100 190 V320H0Z"/>
-  <path fill="url(#river)" d="M564 210 Q607 212 633 220 Q654 227 604 235 Q544 244 541 249 Q538 255 593 260 Q666 265 666 276 Q667 284 600 298 L542 320 H397 Q460 300 539 285 Q601 273 568 268 Q483 258 486 251 Q488 243 565 232 Q624 223 564 210Z"/>
-  <path fill="#171717" d="M0 197 Q73 186 152 216 Q217 239 304 231 Q385 223 457 244 Q481 250 486 253 Q498 260 552 267 Q490 267 421 280 Q327 297 258 320 H0Z"/>
-  <path fill="#111" d="M1100 198 Q1024 197 957 221 Q897 239 824 237 Q757 232 692 247 Q648 258 596 260 Q667 264 667 276 Q664 288 598 300 L544 320 H1100Z"/>
-  <path fill="#202020" d="M0 246 Q103 230 197 255 Q299 278 397 268 Q467 260 519 265 Q435 277 365 300 L307 320H0Z"/>
-  <path fill="#191919" d="M1100 247 Q1000 235 908 257 Q814 281 737 276 Q696 274 667 278 Q646 295 595 306 L550 320H1100Z"/>
-  <path fill="#fff" opacity=".065" filter="url(#grain)" d="M0 0h1100v320H0z"/>
 </svg>
