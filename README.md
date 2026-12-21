@@ -4,7 +4,6 @@
 
 <br />
 
-[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/joaomattos07)
 
 </div>
 
