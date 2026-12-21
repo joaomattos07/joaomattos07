@@ -13,8 +13,8 @@
 <h2 align="center">♙ About me</h2>
 
 <p align="center">
-  Opa! Sou o João Pedro 👋<br />
-  Gosto de programar, explorar tecnologias e transformar ideias em projetos.
+  Olá! Meu nome é João Pedro 👋<br />
+  Desenvolvedor Frontend & UI/UX Designer
 </p>
 
 ---
