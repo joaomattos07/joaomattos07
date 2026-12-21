@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" role="img" aria-labelledby="title">
+  <title id="title">Welcome to João Pedro's GitHub</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101114"/><stop offset=".5" stop-color="#34363b"/><stop offset="1" stop-color="#101114"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#d8dbe2" stop-opacity=".8"/><stop offset="1" stop-color="#9da2ae" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".85" y2="1">
+      <stop stop-color="#fff" stop-opacity=".23"/><stop offset=".48" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".75"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".42"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-50%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+    <clipPath id="bounds"><path d="M0 0h1100v320H0z"/></clipPath>
+    <clipPath id="panel"><rect x="235" y="48" width="630" height="224" rx="25"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <path fill="url(#bg)" d="M0 0h1100v320H0z"/>
+    <ellipse cx="120" cy="35" rx="330" ry="200" fill="url(#glow)"/>
+    <ellipse cx="1010" cy="305" rx="340" ry="210" fill="url(#glow)"/>
+    <g fill="none" stroke="#c4c7cf" filter="url(#soft)">
+      <path d="M-80 310 Q130 10 355 -60" stroke-width="42" opacity=".4"/>
+      <path d="M770 375 Q940 120 1180 50" stroke-width="48" opacity=".45"/>
+    </g>
+    <g fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5">
+      <rect x="60" y="86" width="155" height="155" rx="34" transform="rotate(-22 137 163)"/>
+      <rect x="890" y="73" width="148" height="148" rx="32" transform="rotate(24 964 147)"/>
+      <circle cx="212" cy="37" r="17"/>
+      <circle cx="889" cy="275" r="20"/>
+    </g>
+    <rect x="239" y="61" width="630" height="224" rx="25" fill="#08090b" opacity=".65" filter="url(#shadow)"/>
+    <rect x="235" y="48" width="630" height="224" rx="25" fill="#383a40" fill-opacity=".52"/>
+    <rect x="235" y="48" width="630" height="224" rx="25" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+    <g clip-path="url(#panel)" opacity=".12">
+      <path d="M200 45h350L340 270H110Z" fill="#fff"/>
+    </g>
+    <g fill="#f3f3f5" text-anchor="middle" font-family="Consolas, monospace">
+      <text x="550" y="141" font-size="32" font-weight="600">Welcome to João Pedro's GitHub</text>
+      <text x="550" y="183" font-size="24" opacity=".8">&lt;/&gt;</text>
+    </g>
+  </g>
+</svg>
