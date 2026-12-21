@@ -12,7 +12,6 @@
 </div>
 
 ---
-
 <h2 align="center">♙ About me</h2>
 
 <p align="center">
@@ -24,7 +23,6 @@ focus on creating intuitive experiences.
 </p>
 
 ---
-
 <h2 align="center">⚙ Technologies</h2>
 
 <p align="center">
