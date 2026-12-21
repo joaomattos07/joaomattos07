@@ -13,8 +13,11 @@
 <h2 align="center">♙ About me</h2>
 
 <p align="center">
-  Olá! Meu nome é João Pedro 👋<br />
-  Desenvolvedor Frontend & UI/UX Designer
+  My name is João Pedro De Mattos.<br />
+I’m studying Systems Analysis and Development and work as a Frontend
+Developer & UI/UX Designer. My projects range from
+planning user flows to building web interfaces, with a
+focus on creating intuitive experiences.
 </p>
 
 ---
